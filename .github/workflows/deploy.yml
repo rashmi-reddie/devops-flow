@@ -1,0 +1,17 @@
+name: DevOps-Flow-Engine
+on:
+  workflow_dispatch: # This is the "trigger" your Node.js app pulls
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Simulate Deployment
+        run: |
+          echo "Starting Multi-Cloud Deployment..."
+          echo "Containerizing application..."
+          sleep 5
+          echo "Deployment Successful to Staging Environment!"
